@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aiswarya Valasalan KK | Portfolio</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- tsparticles -->
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+</head>
+<body>
+
+<!-- PARTICLES BACKGROUND -->
+<div id="tsparticles"></div>
+<header class="navbar">
+  <div class="logo">AV.</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button id="themeToggle" class="btn secondary">🌙</button>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="about">
+  <span class="pill">Welcome to my Portfolio</span>
+  <h1>Aiswarya Valasalan <span>KK</span></h1>
+  <h2>MSc Computer Science (Data Analytics) | Aspiring Data Analyst & Developer</h2>
+
+  <p>
+    I am a postgraduate student pursuing MSc in Computer Science with specialization
+    in Data Analytics. Passionate about web development, cybersecurity, and data-driven
+    solutions.
+  </p>
+
+  <div class="hero-actions">
+    <a href="resume.pdf" target="_blank" class="btn primary">
+        <i class="fa-solid fa-file"></i> Resume
+    </a>
+
+    <a href="https://www.linkedin.com/in/aiswarya-valsalan" target="_blank" class="btn secondary">
+      <i class="fab fa-linkedin"></i> LinkedIn
+    </a>
+    <a href="https://github.com/aish5202" target="_blank" class="btn secondary">
+      <i class="fab fa-github"></i> GitHub
+    </a>
+  </div>
+
+  <div class="scroll-down" onclick="scrollToSection('education')">
+    <i class="fa-solid fa-chevron-down bounce"></i>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="section" id="education">
+  <span class="pill center">Education</span>
+  <h2 class="section-title center">Academic Journey</h2>
+
+  <div class="timeline">
+    <div class="timeline-item left reveal">
+        <div class="edu-header">
+            <span class="edu-status pursuing">Pursuing</span>
+        </div>
+      <span class="badge active"><i class="fa-solid fa-graduation-cap"></i> Post Graduation</span>
+      <h4>MSc Computer Science (Data Analytics)</h4>
+      <p>Rajagiri College of Social Science, Kalamassery</p>
+      <small>2025 – Present</small>
+    </div>
+
+    <div class="timeline-item right reveal">
+        <div class="edu-header">
+            <span class="edu-status completed">Completed</span>
+         </div>
+      <span class="badge"><i class="fa-solid fa-graduation-cap"></i> Under Graduation</span>
+      <h4>Bachelor of Computer Application</h4>
+      <p>Bharata Mata College of Commerce and Arts</p>
+      <small>2022 – 2025</small>
+    </div>
+
+    <div class="timeline-item left reveal">
+        <div class="edu-header">
+            <span class="edu-status completed">Completed</span>
+         </div>
+      <span class="badge"><i class="fa-solid fa-school"></i> Higher Secondary</span>
+      <h4>Kerala State Board (12th)</h4>
+      <p>GHSS Elamakkara</p>
+      <small>2022</small>
+    </div>
+
+    <div class="timeline-item right reveal">
+        <div class="edu-header">
+            <span class="edu-status completed">Completed</span>
+         </div>
+      <span class="badge"><i class="fa-solid fa-school"></i> High School</span>
+      <h4>St. Antony’s HSS (10th)</h4>
+      <p>Kacheripady</p>
+      <small>2020</small>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section muted" id="skills">
+  <span class="pill center">Skills</span>
+  <h2 class="section-title center">Technical Expertise</h2>
+
+  <div class="grid">
+    <div class="card reveal">
+      <h4><i class="fa-solid fa-laptop-code"></i> Programming Languages</h4>
+      <div class="tags"><span>C</span><span>C++</span><span>PHP</span><span>Java</span></div>
+    </div>
+
+    <div class="card reveal">
+      <h4><i class="fa-solid fa-globe"></i> Web Development</h4>
+      <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+    </div>
+
+    <div class="card reveal">
+      <h4><i class="fa-solid fa-database"></i> Database Management</h4>
+      <div class="tags"><span>SQL</span><span>MySQL</span></div>
+    </div>
+
+    <div class="card reveal">
+      <h4><i class="fa-solid fa-shield"></i> Domains of Interest</h4>
+      <div class="tags"><span>Data Analytics</span><span>Web Development</span><span>Cyber Security</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+  <span class="pill center">Projects</span>
+  <h2 class="section-title center">Featured Work</h2>
+
+  <div class="grid">
+    <div class="project-card reveal">
+      <span class="badge active">Mini Project</span>
+      <h4>♻️ E-Waste Management System</h4>
+      <p>
+        Web-based platform for efficient e-waste collection and sale with role-based access
+        for Admin, Customer, Recycler, and Collector.
+      </p>
+      <div class="tags"><span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+    </div>
+
+    <div class="project-card reveal">
+      <span class="badge active">Main Project</span>
+      <h4>⛓ Blockchain-Based Land Registry System</h4>
+      <p>
+        Secure digital land registry using Ethereum blockchain ensuring transparency,
+        fraud prevention, and data integrity.
+      </p>
+      <div class="tags"><span>Ethereum</span><span>Smart Contracts</span><span>Blockchain</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="certifications">
+  <span class="pill center">Certifications</span>
+  <h2 class="section-title center">Credentials</h2>
+
+  <div class="credentials-grid">
+    <div class="credential-card reveal">
+      <div class="credential-icon">
+        <i class="fa-solid fa-shield"></i>
+      </div>
+      <h4>Cyber Security Certification</h4>
+      <p>Tech By Heart (Add-on Course)</p>
+    </div>
+
+    <div class="credential-card reveal">
+      <div class="credential-icon">
+        <i class="fa-solid fa-user-secret"></i>
+      </div>
+      <h4>Ethical Hacking Workshop</h4>
+      <p>CC Cyber</p>
+    </div>
+
+    <div class="credential-card reveal">
+      <div class="credential-icon">
+        <i class="fa-solid fa-users"></i>
+      </div>
+      <h4>Online Participation Certificate</h4>
+      <p>
+        Enlightened Masterclass Series – Cybersecurity<br>
+        Robert Gordon University, Aberdeen
+      </p>
+    </div>
+  </div>
+
+</section>
+
+
+<section class="section contact-section" id="contact">
+  <span class="pill center">Contact</span>
+  <h2 class="section-title center">Get In Touch</h2>
+  <p class="section-subtitle center">
+    Feel free to reach out for collaborations, opportunities, or just a friendly chat!
+  </p>
+
+  <div class="contact-grid">
+    <!-- LEFT : FORM -->
+    <form id="contactForm" class="contact-form reveal">
+      <input type="text"  name="user_name" placeholder="Your Name" required />
+      <input type="email" name="user_email" placeholder="Your Email" required />
+      <textarea name="message" placeholder="Your Message" rows="6" required></textarea>
+
+      <button type="submit" class="btn-primary">
+        <i class="fa-regular fa-paper-plane"></i>
+        Send Message
+      </button>
+    </form>
+
+    <!-- RIGHT : INFO -->
+    <div class="contact-card reveal">
+      <h3>Connect With Me</h3>
+
+      <div class="contact-item">
+        <div class="contact-icon">
+          <i class="fa-regular fa-envelope"></i>
+        </div>
+        <div>
+          <span>Email</span>
+          <p>aiswaryavalsalankk@gmail.com</p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">
+          <i class="fa-solid fa-location-dot"></i>
+        </div>
+        <div>
+          <span>Location</span>
+          <p>Kerala, India</p>
+        </div>
+      </div>
+
+      <hr />
+
+      <p class="follow-text">Follow me on social media</p>
+
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/aiswarya-valsalan"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/aish5202"><i class="fa-brands fa-github"></i></a>
+        <a href="mailto:aiswaryavalsalankk@gmail.com"><i class="fa-regular fa-envelope"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Aiswarya Valasalan KK</p>
+  <div class="social">
+    <a href="https://www.linkedin.com/in/aiswarya-valsalan" target="_blank"><i class="fab fa-linkedin"></i></a>
+    <a href="https://github.com/aish5202" target="_blank"><i class="fab fa-github"></i></a>
+    <a href="mailto:aiswaryavalsalankk@gmail.com"><i class="fas fa-envelope"></i></a>
+  </div>
+</footer>
+
+<!-- JS -->
+<script src="script.js"></script>
+</body>
+</html>
